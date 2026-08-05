@@ -2,9 +2,9 @@
 
 Video URL: https://youtu.be/iaomsXWAUeo
 
-This project is a command-line tool for personal financial planning and investment portfolio optimization, (in Python). It is designed to guide a user from a high-level macro financial plan to a detailed, micro-level portfolio allocation.
+This project is a command-line tool for personal financial planning and investment portfolio optimization, (in Python). The main idea is to   guide a user from a high-level macro financial plan to a detailed, micro-level portfolio allocation.
 
-The program runs in two main phases:
+The program runs in 2 main phases:
 
 1.  **Macro Financial Planner:** The script first asks for the user's age, total liquid wealth, and average monthly expenses. Using this data, it calculates their recommended 6-month emergency fund (based on expenses) and their total investable capital. It then applies the "110 - Age" rule to suggest a high-level allocation between long-term (Stocks) and medium-term (Bonds/Cash) assets.
 
